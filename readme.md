@@ -126,6 +126,7 @@ Audio and Music players, Trackers, Digital Audio Workstation software.
 - [Cog](http://cogx.org/) - Audio player similar to Foobar 2000. ![Open Source][oss] ![Star][fav]
 - [Foobar2000](https://foobar2000.org/mac) - Freeware audio player for macOS. ![Free][free]
 - [Idagio](https://about.idagio.com) - Streaming, reinvented for classical music. ![Free][free]
+- [Kaset](https://github.com/sozercan/kaset) - Native macOS client for YouTube Music and YouTube, built with Swift and SwiftUI. ![Open Source][oss]
 - [Mous](https://github.com/bsdelf/mous) - Powerful audio player & converter for FreeBSD/Linux/macOS. ![Open Source][oss]
 - [Museeks](https://museeks.io/) - A simple, clean and cross-platform music player. ![Open Source][oss]
 - [Nulloy](https://nulloy.com/) - OSS Audiophile audio player. ![Open Source][oss]
